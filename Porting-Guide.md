@@ -55,10 +55,8 @@ A more detailed example can be found by studying the code of `examples/triangle-
 ````C
 // legacy code
 char cmdline[] = "...";
-int tristatus;
 
-tristatus = triangulate(cmdline, &in, &out, (struct triangulateio *) nullptr, TriMessageFunction);
-if (tristatus != 0) handle_error();
+triangulate(cmdline, &in, &out, (struct triangulateio *) nullptr, TriMessageFunction);
 
 // process results
 ...
@@ -79,9 +77,7 @@ if (tristatus != TRI_OK) handle_error();
 
 // process results
 ...
-
 ````
-
 ----
 Copyright (c) 2017 Johannes Zarl-Zierl.
 
